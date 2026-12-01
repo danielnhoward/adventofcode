@@ -1,4 +1,4 @@
-import Utils.Run (run, runA)
+import Utils.Run
 
 data Direction = L | R deriving Show
 data Rotation = Rotation Direction Int deriving Show
